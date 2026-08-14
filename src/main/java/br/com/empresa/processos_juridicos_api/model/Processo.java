@@ -36,10 +36,10 @@ public class Processo {
     @Column(name="clase_processual", nullable = false)
     private String classeProcessual;
 
-    @Column(name="assunto")
+    @Column(name="assunto", nullable = false)
     private String assunto;
 
-    @Column(name="area_atuacao")
+    @Column(name="area_atuacao", nullable = false)
     private String areaAtuacao;
 
     @Column(name="status", nullable = false)
@@ -51,7 +51,7 @@ public class Processo {
     @Column(name="nome_magistrado")
     private String nomeMagistradoResponsavel;
 
-    @Column(name="data_ajuizamento")
+    @Column(name="data_ajuizamento", nullable = false)
     private LocalDate dataAjuizamento;
 
     public void setNumeroProcesso(String numeroProcesso){
