@@ -147,9 +147,3 @@ src/main/java/br/com/empresa/processos_juridicos_api
 - O projeto já inclui o `spring-boot-devtools` para ajudar no desenvolvimento.
 - O arquivo `HELP.md` pode ser mantido como referência do template do Spring Initializr, mas este `README.md` centraliza a documentação principal do projeto.
 
-## Próximos passos sugeridos
-
-- Adicionar validações de entrada com Bean Validation
-- Corrigir o método de atualização para atualizar todos os campos necessários
-- Criar testes para controller, service e repository
-- Evoluir a persistência para um banco permanente, se necessário
