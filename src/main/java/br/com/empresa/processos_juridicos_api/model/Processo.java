@@ -1,7 +1,6 @@
 package br.com.empresa.processos_juridicos_api.model;
 
-import jakarta.persistence.Entity;
-import jakarta.persistence.Table;
+import jakarta.persistence.*;
 
 import java.math.BigDecimal;
 import java.time.LocalDate;
@@ -9,20 +8,50 @@ import java.time.LocalDate;
 @Table(name="processo")
 @Entity
 public class Processo {
+    @Id
+    @GeneratedValue(strategy = GenerationType.AUTO)
     private Integer id;
+
+    @Column(name="numero_processo", nullable = false, unique = true, length = 50)
     private String numeroProcesso;
+
+    @Column(name="cliente_vinculado", nullable = false)
     private String clienteVinculado;
+
+    @Column(name="posicao_cliente_processo", nullable = false)
     private String posicaoClienteProcesso;
+
+    @Column(name="tribunal", nullable = false)
     private String tribunal;
+
+    @Column(name="vara", nullable = false)
     private String vara;
-    private String comarcar;
+
+    @Column(name="comarca", nullable = false)
+    private String comarca;
+
+    @Column(name="uf", nullable = false)
     private String uf;
+
+    @Column(name="clase_processual", nullable = false)
     private String classeProcessual;
+
+    @Column(name="assunto")
     private String assunto;
+
+    @Column(name="area_atuacao")
     private String areaAtuacao;
+
+    @Column(name="status", nullable = false)
     private String status;
+
+    @Column(name="valor_causa")
     private BigDecimal valorCausa;
+
+    @Column(name="nome_magistrado")
     private String nomeMagistradoResponsavel;
+
+    @Column(name="data_ajuizamento")
     private LocalDate dataAjuizamento;
 
     public void setNumeroProcesso(String numeroProcesso){
@@ -61,10 +90,10 @@ public class Processo {
     }
 
     public void setComarca(String comarca){
-        this.comarcar = comarca;
+        this.comarca = comarca;
     }
-    public String getComarcar(){
-        return comarcar;
+    public String getComarca(){
+        return comarca;
     }
 
     public void setUf(String uf){
