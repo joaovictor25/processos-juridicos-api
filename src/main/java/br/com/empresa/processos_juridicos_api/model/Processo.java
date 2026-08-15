@@ -124,7 +124,7 @@ public class Processo {
         return areaAtuacao;
     }
 
-    public void setStatus(){
+    public void setStatus(String status){
         this.status = status;
     }
     public String getStatus(){
